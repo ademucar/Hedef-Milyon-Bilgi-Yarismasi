@@ -1,0 +1,241 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ADEM U\u00C7AR\\Desktop\\Ders\\Projelerim\\C# Proje\\WindowsFormsApp1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B7EF4CCA-35DF-49ED-8B76-D4A127547656}|WindowsFormsApp1\\WindowsFormsApp1.csproj|c:\\users\\adem u\u00E7ar\\desktop\\ders\\projelerim\\c# proje\\windowsformsapp1\\windowsformsapp1\\hedef milyon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B7EF4CCA-35DF-49ED-8B76-D4A127547656}|WindowsFormsApp1\\WindowsFormsApp1.csproj|solutionrelative:windowsformsapp1\\hedef milyon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B7EF4CCA-35DF-49ED-8B76-D4A127547656}|WindowsFormsApp1\\WindowsFormsApp1.csproj|C:\\Users\\ADEM U\u00C7AR\\Desktop\\Ders\\Projelerim\\C# Proje\\WindowsFormsApp1\\windowsformsapp1\\hedef milyon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{B7EF4CCA-35DF-49ED-8B76-D4A127547656}|WindowsFormsApp1\\WindowsFormsApp1.csproj|solutionrelative:windowsformsapp1\\hedef milyon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B7EF4CCA-35DF-49ED-8B76-D4A127547656}|WindowsFormsApp1\\WindowsFormsApp1.csproj|C:\\Users\\ADEM U\u00C7AR\\Desktop\\Ders\\Projelerim\\C# Proje\\WindowsFormsApp1\\windowsformsapp1\\ana menu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B7EF4CCA-35DF-49ED-8B76-D4A127547656}|WindowsFormsApp1\\WindowsFormsApp1.csproj|solutionrelative:windowsformsapp1\\ana menu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B7EF4CCA-35DF-49ED-8B76-D4A127547656}|WindowsFormsApp1\\WindowsFormsApp1.csproj|C:\\Users\\ADEM U\u00C7AR\\Desktop\\Ders\\Projelerim\\C# Proje\\WindowsFormsApp1\\windowsformsapp1\\liderlik tablosu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{B7EF4CCA-35DF-49ED-8B76-D4A127547656}|WindowsFormsApp1\\WindowsFormsApp1.csproj|solutionrelative:windowsformsapp1\\liderlik tablosu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B7EF4CCA-35DF-49ED-8B76-D4A127547656}|WindowsFormsApp1\\WindowsFormsApp1.csproj|C:\\Users\\ADEM U\u00C7AR\\Desktop\\Ders\\Projelerim\\C# Proje\\WindowsFormsApp1\\windowsformsapp1\\soru ekle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{B7EF4CCA-35DF-49ED-8B76-D4A127547656}|WindowsFormsApp1\\WindowsFormsApp1.csproj|solutionrelative:windowsformsapp1\\soru ekle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B7EF4CCA-35DF-49ED-8B76-D4A127547656}|WindowsFormsApp1\\WindowsFormsApp1.csproj|C:\\Users\\ADEM U\u00C7AR\\Desktop\\Ders\\Projelerim\\C# Proje\\WindowsFormsApp1\\windowsformsapp1\\soru ekle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B7EF4CCA-35DF-49ED-8B76-D4A127547656}|WindowsFormsApp1\\WindowsFormsApp1.csproj|solutionrelative:windowsformsapp1\\soru ekle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B7EF4CCA-35DF-49ED-8B76-D4A127547656}|WindowsFormsApp1\\WindowsFormsApp1.csproj|C:\\Users\\ADEM U\u00C7AR\\Desktop\\Ders\\Projelerim\\C# Proje\\WindowsFormsApp1\\windowsformsapp1\\ayarlar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{B7EF4CCA-35DF-49ED-8B76-D4A127547656}|WindowsFormsApp1\\WindowsFormsApp1.csproj|solutionrelative:windowsformsapp1\\ayarlar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B7EF4CCA-35DF-49ED-8B76-D4A127547656}|WindowsFormsApp1\\WindowsFormsApp1.csproj|C:\\Users\\ADEM U\u00C7AR\\Desktop\\Ders\\Projelerim\\C# Proje\\WindowsFormsApp1\\windowsformsapp1\\ayarlar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B7EF4CCA-35DF-49ED-8B76-D4A127547656}|WindowsFormsApp1\\WindowsFormsApp1.csproj|solutionrelative:windowsformsapp1\\ayarlar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B7EF4CCA-35DF-49ED-8B76-D4A127547656}|WindowsFormsApp1\\WindowsFormsApp1.csproj|C:\\Users\\ADEM U\u00C7AR\\Desktop\\Ders\\Projelerim\\C# Proje\\WindowsFormsApp1\\windowsformsapp1\\emegi gecenler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{B7EF4CCA-35DF-49ED-8B76-D4A127547656}|WindowsFormsApp1\\WindowsFormsApp1.csproj|solutionrelative:windowsformsapp1\\emegi gecenler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B7EF4CCA-35DF-49ED-8B76-D4A127547656}|WindowsFormsApp1\\WindowsFormsApp1.csproj|C:\\Users\\ADEM U\u00C7AR\\Desktop\\Ders\\Projelerim\\C# Proje\\WindowsFormsApp1\\windowsformsapp1\\nasil oynanir.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{B7EF4CCA-35DF-49ED-8B76-D4A127547656}|WindowsFormsApp1\\WindowsFormsApp1.csproj|solutionrelative:windowsformsapp1\\nasil oynanir.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B7EF4CCA-35DF-49ED-8B76-D4A127547656}|WindowsFormsApp1\\WindowsFormsApp1.csproj|C:\\Users\\ADEM U\u00C7AR\\Desktop\\Ders\\Projelerim\\C# Proje\\WindowsFormsApp1\\windowsformsapp1\\telefon jokeri.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{B7EF4CCA-35DF-49ED-8B76-D4A127547656}|WindowsFormsApp1\\WindowsFormsApp1.csproj|solutionrelative:windowsformsapp1\\telefon jokeri.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B7EF4CCA-35DF-49ED-8B76-D4A127547656}|WindowsFormsApp1\\WindowsFormsApp1.csproj|C:\\Users\\ADEM U\u00C7AR\\Desktop\\Ders\\Projelerim\\C# Proje\\WindowsFormsApp1\\windowsformsapp1\\ana menu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{B7EF4CCA-35DF-49ED-8B76-D4A127547656}|WindowsFormsApp1\\WindowsFormsApp1.csproj|solutionrelative:windowsformsapp1\\ana menu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B7EF4CCA-35DF-49ED-8B76-D4A127547656}|WindowsFormsApp1\\WindowsFormsApp1.csproj|C:\\Users\\ADEM U\u00C7AR\\Desktop\\Ders\\Projelerim\\C# Proje\\WindowsFormsApp1\\windowsformsapp1\\liderlik tablosu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B7EF4CCA-35DF-49ED-8B76-D4A127547656}|WindowsFormsApp1\\WindowsFormsApp1.csproj|solutionrelative:windowsformsapp1\\liderlik tablosu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B7EF4CCA-35DF-49ED-8B76-D4A127547656}|WindowsFormsApp1\\WindowsFormsApp1.csproj|C:\\Users\\ADEM U\u00C7AR\\Desktop\\Ders\\Projelerim\\C# Proje\\WindowsFormsApp1\\windowsformsapp1\\telefon jokeri.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B7EF4CCA-35DF-49ED-8B76-D4A127547656}|WindowsFormsApp1\\WindowsFormsApp1.csproj|solutionrelative:windowsformsapp1\\telefon jokeri.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "HEDEF MILYON.cs",
+              "DocumentMoniker": "C:\\Users\\ADEM U\u00C7AR\\Desktop\\Ders\\Projelerim\\C# Proje\\WindowsFormsApp1\\WindowsFormsApp1\\HEDEF MILYON.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp1\\HEDEF MILYON.cs",
+              "ToolTip": "C:\\Users\\ADEM U\u00C7AR\\Desktop\\Ders\\Projelerim\\C# Proje\\WindowsFormsApp1\\WindowsFormsApp1\\HEDEF MILYON.cs",
+              "RelativeToolTip": "WindowsFormsApp1\\HEDEF MILYON.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAALgBAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-22T10:06:42.408Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "HEDEF MILYON.cs [Tasar\u0131m]",
+              "DocumentMoniker": "C:\\Users\\ADEM U\u00C7AR\\Desktop\\Ders\\Projelerim\\C# Proje\\WindowsFormsApp1\\WindowsFormsApp1\\HEDEF MILYON.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp1\\HEDEF MILYON.cs",
+              "ToolTip": "C:\\Users\\ADEM U\u00C7AR\\Desktop\\Ders\\Projelerim\\C# Proje\\WindowsFormsApp1\\WindowsFormsApp1\\HEDEF MILYON.cs [Tasar\u0131m]",
+              "RelativeToolTip": "WindowsFormsApp1\\HEDEF MILYON.cs [Tasar\u0131m]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-21T10:57:27.218Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ANA MENU.cs",
+              "DocumentMoniker": "C:\\Users\\ADEM U\u00C7AR\\Desktop\\Ders\\Projelerim\\C# Proje\\WindowsFormsApp1\\WindowsFormsApp1\\ANA MENU.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp1\\ANA MENU.cs",
+              "ToolTip": "C:\\Users\\ADEM U\u00C7AR\\Desktop\\Ders\\Projelerim\\C# Proje\\WindowsFormsApp1\\WindowsFormsApp1\\ANA MENU.cs",
+              "RelativeToolTip": "WindowsFormsApp1\\ANA MENU.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAKIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-20T11:29:40.468Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ANA MENU.cs [Tasar\u0131m]",
+              "DocumentMoniker": "C:\\Users\\ADEM U\u00C7AR\\Desktop\\Ders\\Projelerim\\C# Proje\\WindowsFormsApp1\\WindowsFormsApp1\\ANA MENU.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp1\\ANA MENU.cs",
+              "ToolTip": "C:\\Users\\ADEM U\u00C7AR\\Desktop\\Ders\\Projelerim\\C# Proje\\WindowsFormsApp1\\WindowsFormsApp1\\ANA MENU.cs [Tasar\u0131m]",
+              "RelativeToolTip": "WindowsFormsApp1\\ANA MENU.cs [Tasar\u0131m]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-22T10:15:02.899Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "TELEFON JOKERI.cs",
+              "DocumentMoniker": "C:\\Users\\ADEM U\u00C7AR\\Desktop\\Ders\\Projelerim\\C# Proje\\WindowsFormsApp1\\WindowsFormsApp1\\TELEFON JOKERI.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp1\\TELEFON JOKERI.cs",
+              "ToolTip": "C:\\Users\\ADEM U\u00C7AR\\Desktop\\Ders\\Projelerim\\C# Proje\\WindowsFormsApp1\\WindowsFormsApp1\\TELEFON JOKERI.cs*",
+              "RelativeToolTip": "WindowsFormsApp1\\TELEFON JOKERI.cs*",
+              "ViewState": "AgIAACYAAAAAAAAAAAAowFEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-21T16:11:31.042Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "TELEFON JOKERI.cs [Tasar\u0131m]",
+              "DocumentMoniker": "C:\\Users\\ADEM U\u00C7AR\\Desktop\\Ders\\Projelerim\\C# Proje\\WindowsFormsApp1\\WindowsFormsApp1\\TELEFON JOKERI.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp1\\TELEFON JOKERI.cs",
+              "ToolTip": "C:\\Users\\ADEM U\u00C7AR\\Desktop\\Ders\\Projelerim\\C# Proje\\WindowsFormsApp1\\WindowsFormsApp1\\TELEFON JOKERI.cs [Tasar\u0131m]*",
+              "RelativeToolTip": "WindowsFormsApp1\\TELEFON JOKERI.cs [Tasar\u0131m]*",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-21T16:10:10.871Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "LIDERLIK TABLOSU.cs",
+              "DocumentMoniker": "C:\\Users\\ADEM U\u00C7AR\\Desktop\\Ders\\Projelerim\\C# Proje\\WindowsFormsApp1\\WindowsFormsApp1\\LIDERLIK TABLOSU.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp1\\LIDERLIK TABLOSU.cs",
+              "ToolTip": "C:\\Users\\ADEM U\u00C7AR\\Desktop\\Ders\\Projelerim\\C# Proje\\WindowsFormsApp1\\WindowsFormsApp1\\LIDERLIK TABLOSU.cs*",
+              "RelativeToolTip": "WindowsFormsApp1\\LIDERLIK TABLOSU.cs*",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAAwGcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-21T16:58:45.112Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "LIDERLIK TABLOSU.cs [Tasar\u0131m]",
+              "DocumentMoniker": "C:\\Users\\ADEM U\u00C7AR\\Desktop\\Ders\\Projelerim\\C# Proje\\WindowsFormsApp1\\WindowsFormsApp1\\LIDERLIK TABLOSU.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp1\\LIDERLIK TABLOSU.cs",
+              "ToolTip": "C:\\Users\\ADEM U\u00C7AR\\Desktop\\Ders\\Projelerim\\C# Proje\\WindowsFormsApp1\\WindowsFormsApp1\\LIDERLIK TABLOSU.cs [Tasar\u0131m]*",
+              "RelativeToolTip": "WindowsFormsApp1\\LIDERLIK TABLOSU.cs [Tasar\u0131m]*",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-21T16:56:21.644Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "NASIL OYNANIR.cs [Tasar\u0131m]",
+              "DocumentMoniker": "C:\\Users\\ADEM U\u00C7AR\\Desktop\\Ders\\Projelerim\\C# Proje\\WindowsFormsApp1\\WindowsFormsApp1\\NASIL OYNANIR.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp1\\NASIL OYNANIR.cs",
+              "ToolTip": "C:\\Users\\ADEM U\u00C7AR\\Desktop\\Ders\\Projelerim\\C# Proje\\WindowsFormsApp1\\WindowsFormsApp1\\NASIL OYNANIR.cs [Tasar\u0131m]",
+              "RelativeToolTip": "WindowsFormsApp1\\NASIL OYNANIR.cs [Tasar\u0131m]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-22T13:34:20.586Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "EMEGI GECENLER.cs [Tasar\u0131m]",
+              "DocumentMoniker": "C:\\Users\\ADEM U\u00C7AR\\Desktop\\Ders\\Projelerim\\C# Proje\\WindowsFormsApp1\\WindowsFormsApp1\\EMEGI GECENLER.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp1\\EMEGI GECENLER.cs",
+              "ToolTip": "C:\\Users\\ADEM U\u00C7AR\\Desktop\\Ders\\Projelerim\\C# Proje\\WindowsFormsApp1\\WindowsFormsApp1\\EMEGI GECENLER.cs [Tasar\u0131m]",
+              "RelativeToolTip": "WindowsFormsApp1\\EMEGI GECENLER.cs [Tasar\u0131m]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-22T14:23:23.726Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "AYARLAR.cs",
+              "DocumentMoniker": "C:\\Users\\ADEM U\u00C7AR\\Desktop\\Ders\\Projelerim\\C# Proje\\WindowsFormsApp1\\WindowsFormsApp1\\AYARLAR.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp1\\AYARLAR.cs",
+              "ToolTip": "C:\\Users\\ADEM U\u00C7AR\\Desktop\\Ders\\Projelerim\\C# Proje\\WindowsFormsApp1\\WindowsFormsApp1\\AYARLAR.cs*",
+              "RelativeToolTip": "WindowsFormsApp1\\AYARLAR.cs*",
+              "ViewState": "AgIAAJgAAAAAAAAAAAAuwLgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-23T12:59:09.12Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AYARLAR.cs [Tasar\u0131m]",
+              "DocumentMoniker": "C:\\Users\\ADEM U\u00C7AR\\Desktop\\Ders\\Projelerim\\C# Proje\\WindowsFormsApp1\\WindowsFormsApp1\\AYARLAR.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp1\\AYARLAR.cs",
+              "ToolTip": "C:\\Users\\ADEM U\u00C7AR\\Desktop\\Ders\\Projelerim\\C# Proje\\WindowsFormsApp1\\WindowsFormsApp1\\AYARLAR.cs [Tasar\u0131m]*",
+              "RelativeToolTip": "WindowsFormsApp1\\AYARLAR.cs [Tasar\u0131m]*",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-23T12:58:28.356Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "SORU EKLE.cs",
+              "DocumentMoniker": "C:\\Users\\ADEM U\u00C7AR\\Desktop\\Ders\\Projelerim\\C# Proje\\WindowsFormsApp1\\WindowsFormsApp1\\SORU EKLE.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp1\\SORU EKLE.cs",
+              "ToolTip": "C:\\Users\\ADEM U\u00C7AR\\Desktop\\Ders\\Projelerim\\C# Proje\\WindowsFormsApp1\\WindowsFormsApp1\\SORU EKLE.cs*",
+              "RelativeToolTip": "WindowsFormsApp1\\SORU EKLE.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAMUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-27T18:24:46.814Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "SORU EKLE.cs [Tasar\u0131m]",
+              "DocumentMoniker": "C:\\Users\\ADEM U\u00C7AR\\Desktop\\Ders\\Projelerim\\C# Proje\\WindowsFormsApp1\\WindowsFormsApp1\\SORU EKLE.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp1\\SORU EKLE.cs",
+              "ToolTip": "C:\\Users\\ADEM U\u00C7AR\\Desktop\\Ders\\Projelerim\\C# Proje\\WindowsFormsApp1\\WindowsFormsApp1\\SORU EKLE.cs [Tasar\u0131m]*",
+              "RelativeToolTip": "WindowsFormsApp1\\SORU EKLE.cs [Tasar\u0131m]*",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-24T21:47:11.668Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
